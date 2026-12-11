@@ -3,7 +3,7 @@ title: チュートリアル 4：高度な関数
 description: 高度なSQL関数を使用して、Observability Insights テレメトリを分析する方法を説明します。
 source-git-commit: 91a61d33010192cedce7d40a45ffe86f32e4824b
 workflow-type: tm+mt
-source-wordcount: '480'
+source-wordcount: '483'
 ht-degree: 1%
 ---
 
@@ -124,7 +124,7 @@ NRQLでは、「ホストごとの最大数の平均」などのサブクエリ�
 | 目標 | SQL アプローチ |
 | --------------------------------------- | -------------------------------------------------------------------- |
 | グループごとの値を入力し、グループをランク付けします | `FACET group` + `ORDER BY alias` + `LIMIT` |
-| 2つの集計の比率 | [数式ウィジェット &#x200B;](tutorial-3.md#combine-queries-with-formula-widgets) |
+| 2つの集計の比率 | [数式ウィジェット ](tutorial-3.md#combine-queries-with-formula-widgets) |
 | ホストごとの値、次に「最悪のホスト」 | `FACET host ORDER BY alias DESC LIMIT 1` |
 | ホストあたりの平均時間 | `FACET host TIMESERIES AUTO`、シリーズを読む |
 
