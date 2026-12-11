@@ -3,7 +3,7 @@ title: チュートリアル 4：高度な関数
 description: 高度なSQL関数を使用して、Observability Insights テレメトリを分析する方法を説明します。
 source-git-commit: 91a61d33010192cedce7d40a45ffe86f32e4824b
 workflow-type: tm+mt
-source-wordcount: '480'
+source-wordcount: '483'
 ht-degree: 1%
 ---
 
